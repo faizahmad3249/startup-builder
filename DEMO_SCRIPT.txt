@@ -1,0 +1,23 @@
+[0:00 — HOOK]
+Building a startup from scratch takes months of painful research, planning, and financial modeling before you even write your first line of code. What if you could condense that entire foundation phase into minutes?
+
+[0:20 — WHAT IT IS]
+My project is the AI Startup Builder. It's an automated, multi-agent orchestration system that takes a simple startup idea and autonomously researches the market, generates a business plan, and builds a financial model—all within a secure, human-in-the-loop environment. 
+
+[0:40 — SHOW THE BANNER]
+(show assets/cover_page_banner.png)
+As you can see from our project cover, the goal here is to be Automated, Secure, and Intelligent, giving founders a massive head start on day one.
+
+[1:00 — ARCHITECTURE]
+(show assets/architecture_diagram.png)
+Here's how it works under the hood. The user interacts with the central startup_orchestrator agent. When a user submits an idea, the orchestrator delegates the heavy lifting to three specialized sub-agents: the Market Research Agent, the Business Plan Generator, and the Financial Modeler. Before any sensitive external data is pulled, our Security Checkpoint node scans the input for prompt injections. Finally, because building a startup requires human intuition, we have a Human Approval pause node where the user reviews the generated business model before the system finalizes the financial projections.
+
+[2:00 — LIVE DEMO]
+(switch to Playground UI)
+Let's see it in action. I'm going to type in: "I want to start an AI-powered pet sitting service." 
+You can see the orchestrator immediately analyzing the request and spinning up the Market Research Agent. It's pulling current competitor data right now. Next, the Business Plan Generator is structuring the value proposition and go-to-market strategy. 
+(Wait for HITL pause)
+Ah, here it paused. The agent is asking for my approval on the pricing model before generating the financials. I'll click "Approve". Now the Financial Modeler finishes up, giving me a clean 3-year revenue projection.
+
+[3:30 — CONCLUSION]
+With the AI Startup Builder, founders no longer have to stare at a blank page. By combining specialized AI agents with human oversight, we're democratizing entrepreneurship and turning ideas into actionable roadmaps instantly. Thank you for watching!
